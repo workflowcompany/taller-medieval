@@ -6,30 +6,40 @@
       "y": 948
     },
     "ancla_sprite": {
-      "x": 256,
-      "y": 365
+      "x": 128.0,
+      "y": 182.5
     },
-    "escala": 0.6666666666666666,
+    "escala": 1.3333,
     "animaciones": {
       "trabajando": {
-        "archivo": "cronista/cronista_trabajando.png",
+        "archivo": "cronista/cronista_trabajando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "esperando": {
-        "archivo": "cronista/cronista_esperando.png",
+        "archivo": "cronista/cronista_esperando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "bloqueado": {
-        "archivo": "cronista/cronista_bloqueado.png",
+        "archivo": "cronista/cronista_bloqueado.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       }
-    }
+    },
+    "base": "cronista/base.webp"
   },
   "escriba": {
     "estacion": "Guion",
@@ -38,30 +48,40 @@
       "y": 1337
     },
     "ancla_sprite": {
-      "x": 256,
-      "y": 388
+      "x": 128.0,
+      "y": 194.0
     },
-    "escala": 0.6844106463878327,
+    "escala": 1.3688,
     "animaciones": {
       "trabajando": {
-        "archivo": "escriba/escriba_trabajando.png",
+        "archivo": "escriba/escriba_trabajando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "esperando": {
-        "archivo": "escriba/escriba_esperando.png",
+        "archivo": "escriba/escriba_esperando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "bloqueado": {
-        "archivo": "escriba/escriba_bloqueado.png",
+        "archivo": "escriba/escriba_bloqueado.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       }
-    }
+    },
+    "base": "escriba/base.webp"
   },
   "pregonero": {
     "estacion": "Voz",
@@ -70,30 +90,40 @@
       "y": 1188
     },
     "ancla_sprite": {
-      "x": 256,
-      "y": 409
+      "x": 128.0,
+      "y": 204.5
     },
-    "escala": 0.7328990228013029,
+    "escala": 1.4658,
     "animaciones": {
       "trabajando": {
-        "archivo": "pregonero/pregonero_trabajando.png",
+        "archivo": "pregonero/pregonero_trabajando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "esperando": {
-        "archivo": "pregonero/pregonero_esperando.png",
+        "archivo": "pregonero/pregonero_esperando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "bloqueado": {
-        "archivo": "pregonero/pregonero_bloqueado.png",
+        "archivo": "pregonero/pregonero_bloqueado.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       }
-    }
+    },
+    "base": "pregonero/base.webp"
   },
   "estratega": {
     "estacion": "Dirección",
@@ -102,30 +132,40 @@
       "y": 723
     },
     "ancla_sprite": {
-      "x": 256,
-      "y": 409
+      "x": 128.0,
+      "y": 204.5
     },
-    "escala": 0.749185667752443,
+    "escala": 1.4984,
     "animaciones": {
       "trabajando": {
-        "archivo": "estratega/estratega_trabajando.png",
+        "archivo": "estratega/estratega_trabajando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "esperando": {
-        "archivo": "estratega/estratega_esperando.png",
+        "archivo": "estratega/estratega_esperando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "bloqueado": {
-        "archivo": "estratega/estratega_bloqueado.png",
+        "archivo": "estratega/estratega_bloqueado.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       }
-    }
+    },
+    "base": "estratega/base.webp"
   },
   "herrero": {
     "estacion": "Animación",
@@ -134,30 +174,40 @@
       "y": 658
     },
     "ancla_sprite": {
-      "x": 256,
-      "y": 410
+      "x": 128.0,
+      "y": 205.0
     },
-    "escala": 0.7467532467532467,
+    "escala": 1.4935,
     "animaciones": {
       "trabajando": {
-        "archivo": "herrero/herrero_trabajando.png",
+        "archivo": "herrero/herrero_trabajando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "esperando": {
-        "archivo": "herrero/herrero_esperando.png",
+        "archivo": "herrero/herrero_esperando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "bloqueado": {
-        "archivo": "herrero/herrero_bloqueado.png",
+        "archivo": "herrero/herrero_bloqueado.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       }
-    }
+    },
+    "base": "herrero/base.webp"
   },
   "maestro": {
     "estacion": "Revisar guion",
@@ -166,35 +216,53 @@
       "y": 1110
     },
     "ancla_sprite": {
-      "x": 256,
-      "y": 388
+      "x": 128.0,
+      "y": 194.0
     },
-    "escala": 0.7196969696969697,
+    "escala": 1.4394,
     "animaciones": {
       "revisando": {
-        "archivo": "maestro/maestro_revisando.png",
+        "archivo": "maestro/maestro_revisando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "esperando": {
-        "archivo": "maestro/maestro_esperando.png",
+        "archivo": "maestro/maestro_esperando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": true
+        "loop": true,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "aprobando": {
-        "archivo": "maestro/maestro_aprobando.png",
+        "archivo": "maestro/maestro_aprobando.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": false
+        "loop": false,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       },
       "pidiendo_cambios": {
-        "archivo": "maestro/maestro_pidiendo_cambios.png",
+        "archivo": "maestro/maestro_pidiendo_cambios.webp",
         "cuadros": 30,
         "fps": 10,
-        "loop": false
+        "loop": false,
+        "columnas": 6,
+        "filas": 5,
+        "tamano_cuadro": 256
       }
+    },
+    "base": "maestro/base.webp",
+    "capa_frontal": {
+      "archivo": "capas/escritorio_maestro.webp",
+      "x": 800,
+      "y": 1000
     }
   }
 }
